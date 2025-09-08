@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Peminjam</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1 class="title">Edit Peminjam</h1>
+    <form method="post" class="form">
+        <label>Nama Peminjam:</label>
+        <input type="text" name="namaPeminjam" value="{{ Peminjam.namaPeminjam }}" required>
+        <label>Nama Buku:</label>
+        <input type="text" name="namaBuku" value="{{ Peminjam.namaBuku }}" required>
+        <label>Tanggal Peminjam:</label>
+        <input type="date" name="tanggalPeminjaman" value="{{ Peminjam.tanggalPeminjaman }}" required>
+        <label>tanggalPengembalian:</label>
+        <input type="date" name="tanggalPengembalian" value="{{ Peminjam.tanggalPengembalian }}" required>
+        <div class="form-action">
+        <button type="submit" class="btn primary">Update</button>
+        <a href="{{ url_for('index') }}"><button type="button" class="btn">Kembali</button></a>
+    </div>
+    </form>
+</div>
+</body>
+</html>
